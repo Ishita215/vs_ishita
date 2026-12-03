@@ -97,8 +97,8 @@ No repository topics have been added yet.
 
 ### Featured Projects
 
-- [Aroma-Roots](https://github.com/Ishita215/Aroma-Roots) - No description provided. (TypeScript, 0 stars)
 - [Porfolio_Ishitha](https://github.com/Ishita215/Porfolio_Ishitha) - A personal Portfolio website (TypeScript, 0 stars)
+- [Aroma-Roots](https://github.com/Ishita215/Aroma-Roots) - No description provided. (TypeScript, 0 stars)
 - [WayFound](https://github.com/Ishita215/WayFound) - No description provided. (JavaScript, 0 stars)
 - [vs_ishita](https://github.com/Ishita215/vs_ishita) - No description provided. (Python, 0 stars)
 - [Portfolio_Ishita](https://github.com/Ishita215/Portfolio_Ishita) - No description provided. (JavaScript, 0 stars)
