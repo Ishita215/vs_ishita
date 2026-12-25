@@ -83,13 +83,13 @@ This section is generated from **Ishita215's** public GitHub repositories and pr
 
 > I build, break, learn, and build again. 💻 Turning ideas into intelligent products with AI, full-stack development & a little creativity. 🚀
 
-**15** original public repositories · **0** followers · **0** following
+**28** original public repositories · **0** followers · **0** following
 
 ### Repository Language Signals
 
-![JavaScript](https://img.shields.io/badge/JavaScript-2f81f7?style=flat-square) ![CSS](https://img.shields.io/badge/CSS-2f81f7?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-2f81f7?style=flat-square) ![Python](https://img.shields.io/badge/Python-2f81f7?style=flat-square) ![PHP](https://img.shields.io/badge/PHP-2f81f7?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-2f81f7?style=flat-square) ![HTML](https://img.shields.io/badge/HTML-2f81f7?style=flat-square) ![Java](https://img.shields.io/badge/Java-2f81f7?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-2f81f7?style=flat-square) ![Python](https://img.shields.io/badge/Python-2f81f7?style=flat-square) ![CSS](https://img.shields.io/badge/CSS-2f81f7?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-2f81f7?style=flat-square) ![MDX](https://img.shields.io/badge/MDX-2f81f7?style=flat-square) ![PHP](https://img.shields.io/badge/PHP-2f81f7?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-2f81f7?style=flat-square) ![HTML](https://img.shields.io/badge/HTML-2f81f7?style=flat-square)
 
-Most-used languages by repository count: **JavaScript** (5), **CSS** (2), **TypeScript** (2), **Python** (1), **PHP** (1), **C++** (1), **HTML** (1), **Java** (1).
+Most-used languages by repository count: **JavaScript** (9), **Python** (6), **CSS** (4), **TypeScript** (3), **MDX** (1), **PHP** (1), **C++** (1), **HTML** (1).
 
 ### Project Topics
 
@@ -97,11 +97,11 @@ No repository topics have been added yet.
 
 ### Featured Projects
 
-- [Noice_Club](https://github.com/Ishita215/Noice_Club) - No description provided. (CSS, 0 stars)
-- [Porfolio_Ishitha](https://github.com/Ishita215/Porfolio_Ishitha) - A personal Portfolio website (TypeScript, 0 stars)
-- [Aroma-Roots](https://github.com/Ishita215/Aroma-Roots) - No description provided. (TypeScript, 0 stars)
-- [WayFound](https://github.com/Ishita215/WayFound) - No description provided. (JavaScript, 0 stars)
-- [vs_ishita](https://github.com/Ishita215/vs_ishita) - No description provided. (Python, 0 stars)
+- [ProbeX](https://github.com/Ishita215/ProbeX) - No description provided. (JavaScript, 0 stars)
+- [EmoTrack](https://github.com/Ishita215/EmoTrack) - No description provided. (Python, 0 stars)
+- [matching_game](https://github.com/Ishita215/matching_game) - No description provided. (JavaScript, 0 stars)
+- [Razorpay_clone](https://github.com/Ishita215/Razorpay_clone) - No description provided. (CSS, 0 stars)
+- [Transtion_chair](https://github.com/Ishita215/Transtion_chair) - No description provided. (CSS, 0 stars)
 
 _Updated automatically from GitHub._
 <!-- GITHUB_ANALYSIS_END -->
