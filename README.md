@@ -83,7 +83,7 @@ This section is generated from **Ishita215's** public GitHub repositories and pr
 
 > I build, break, learn, and build again. 💻 Turning ideas into intelligent products with AI, full-stack development & a little creativity. 🚀
 
-**28** original public repositories · **0** followers · **0** following
+**29** original public repositories · **0** followers · **0** following
 
 ### Repository Language Signals
 
@@ -97,11 +97,11 @@ No repository topics have been added yet.
 
 ### Featured Projects
 
+- [SQL_Based_Netflix_Project](https://github.com/Ishita215/SQL_Based_Netflix_Project) - No description provided. (language not specified, 0 stars)
 - [ProbeX](https://github.com/Ishita215/ProbeX) - No description provided. (JavaScript, 0 stars)
 - [EmoTrack](https://github.com/Ishita215/EmoTrack) - No description provided. (Python, 0 stars)
 - [matching_game](https://github.com/Ishita215/matching_game) - No description provided. (JavaScript, 0 stars)
 - [Razorpay_clone](https://github.com/Ishita215/Razorpay_clone) - No description provided. (CSS, 0 stars)
-- [Transtion_chair](https://github.com/Ishita215/Transtion_chair) - No description provided. (CSS, 0 stars)
 
 _Updated automatically from GitHub._
 <!-- GITHUB_ANALYSIS_END -->
