@@ -87,9 +87,9 @@ This section is generated from **Ishita215's** public GitHub repositories and pr
 
 ### Repository Language Signals
 
-![JavaScript](https://img.shields.io/badge/JavaScript-2f81f7?style=flat-square) ![Python](https://img.shields.io/badge/Python-2f81f7?style=flat-square) ![CSS](https://img.shields.io/badge/CSS-2f81f7?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-2f81f7?style=flat-square) ![MDX](https://img.shields.io/badge/MDX-2f81f7?style=flat-square) ![PHP](https://img.shields.io/badge/PHP-2f81f7?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-2f81f7?style=flat-square) ![HTML](https://img.shields.io/badge/HTML-2f81f7?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-2f81f7?style=flat-square) ![Python](https://img.shields.io/badge/Python-2f81f7?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-2f81f7?style=flat-square) ![CSS](https://img.shields.io/badge/CSS-2f81f7?style=flat-square) ![MDX](https://img.shields.io/badge/MDX-2f81f7?style=flat-square) ![PHP](https://img.shields.io/badge/PHP-2f81f7?style=flat-square) ![C++](https://img.shields.io/badge/C%2B%2B-2f81f7?style=flat-square) ![HTML](https://img.shields.io/badge/HTML-2f81f7?style=flat-square)
 
-Most-used languages by repository count: **JavaScript** (9), **Python** (6), **CSS** (4), **TypeScript** (3), **MDX** (1), **PHP** (1), **C++** (1), **HTML** (1).
+Most-used languages by repository count: **JavaScript** (8), **Python** (6), **TypeScript** (4), **CSS** (4), **MDX** (1), **PHP** (1), **C++** (1), **HTML** (1).
 
 ### Project Topics
 
@@ -97,11 +97,11 @@ No repository topics have been added yet.
 
 ### Featured Projects
 
+- [WayFound](https://github.com/Ishita215/WayFound) - No description provided. (TypeScript, 0 stars)
 - [SQL_Based_Netflix_Project](https://github.com/Ishita215/SQL_Based_Netflix_Project) - No description provided. (language not specified, 0 stars)
 - [ProbeX](https://github.com/Ishita215/ProbeX) - No description provided. (JavaScript, 0 stars)
 - [EmoTrack](https://github.com/Ishita215/EmoTrack) - No description provided. (Python, 0 stars)
 - [matching_game](https://github.com/Ishita215/matching_game) - No description provided. (JavaScript, 0 stars)
-- [Razorpay_clone](https://github.com/Ishita215/Razorpay_clone) - No description provided. (CSS, 0 stars)
 
 _Updated automatically from GitHub._
 <!-- GITHUB_ANALYSIS_END -->
